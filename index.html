@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="💕 A special love letter just for you 💕">
+  <title>💕 For My Love 💕</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Quicksand:wght@300;400;500;600;700&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- background bunga fyp -->
+  <div class="flower-container"></div>
+
+  <!-- background music -->
+  <audio id="bgMusic" src="assets/songs.mp3" loop></audio>
+
+  <!-- amplop -->
+<div class="envelope-wrapper" id="envelope">
+  <div class="envelope">
+    <div class="back"></div>
+    <div class="letter"></div>
+    <div class="front"></div>
+    <div class="top"></div>
+
+    <!-- ❤️ STIKER LOVE -->
+    <div class="seal">❤️</div>
+
+  </div>
+  <div class="tap">tap to open</div>
+</div>
+
+
+  <!-- kartu cinta -->
+  <div class="card hidden" id="card">
+
+    <!-- foto style cuci -->
+    <div class="photo-frame">
+      <img src="assets/photo.jpg" alt="you">
+    </div>
+
+    <!-- teks nembak -->
+    <p id="text"></p>
+
+    <!-- gif lucu -->
+    <div class="gif-container">
+      <img class="gif" src="assets/gif.gif" alt="gif">
+      <img class="gif extra-gif" src="assets/gif1.gif" alt="extra cute gif">
+    </div>
+
+    <!-- tombol aksi -->
+    <div class="buttons">
+      <button id="yes">Terima</button>
+      <button id="no">Tolak</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
